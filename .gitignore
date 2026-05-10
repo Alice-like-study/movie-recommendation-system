@@ -1,0 +1,19 @@
+# 环境变量与本地库（勿提交）
+.env
+.env.*
+!.env.example
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Node / Next
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# 工具
+.vercel/
